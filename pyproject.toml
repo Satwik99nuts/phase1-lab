@@ -1,7 +1,7 @@
 [project]
 name = "phase1-lab"
 version = "0.1.0"
-description = "Add your description here"
+description = "A practical Python engineering lab covering project setup, dependency management, HTTP requests, and Git workflows."
 readme = "README.md"
 authors = [
     { name = "Satwik Shivam", email = "149561469+Satwik99nuts@users.noreply.github.com" }
